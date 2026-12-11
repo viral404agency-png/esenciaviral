@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VIRAL 404 · Business City</title>
+  <meta name="claude:search" content="Ciudad digital interactiva e isométrica de una agencia de marketing: el visitante toca edificios de siete distritos conectados como un ecosistema (inmobiliario, arquitectura, creativo, tecnológico, negocios, portafolio y un emprendimiento de joyería) y abre paneles con casos reales, imágenes, pasos de trabajo y contacto. Estética oscura morada con neón magenta, lila y cian; cabe completa en la primera pantalla del celular, pensada para eventos con código QR.">
+  <meta name="description" content="¡Rompe las reglas, marca el futuro! Una ciudad donde estrategia, creatividad y tecnología se conectan para hacer crecer negocios.">
+  <meta name="theme-color" content="#0E0416">
+  <meta property="og:title" content="VIRAL 404 · Business City">
+  <meta property="og:description" content="Estrategia · Creatividad · Tecnología. Explora la ciudad.">
+  <meta property="og:image" content="assets/img/vx-banner.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- intro corta: la ciudad aparece en ~1 segundo -->
+  <div id="intro" aria-hidden="true">
+    <div><img class="logo glitch" src="assets/img/vx-logo-t.webp" alt=""><p>BUSINESS CITY</p></div>
+  </div>
+
+  <header class="top">
+    <img class="logo" src="assets/img/vx-logo-t.webp" alt="VIRAL 404 Marketing Agency">
+    <div class="progress" id="dots" aria-label="Distritos recorridos"></div>
+  </header>
+
+  <main class="stage">
+    <section class="hero">
+      <div class="kicker" id="slogan"></div>
+      <h1>Les traigo un poco de la <em>esencia</em> de mi negocio</h1>
+      <p class="desc" id="concept"></p>
+      <div class="hint">Toca un edificio</div>
+    </section>
+
+    <div id="cityWrap">
+      <svg id="city" role="img" aria-label="Ciudad interactiva con siete distritos conectados alrededor de Viral 404"></svg>
+    </div>
+  </main>
+
+  <nav class="dock" id="dock" aria-label="Distritos"></nav>
+
+  <div id="scrim"></div>
+  <aside id="panel" aria-hidden="true" aria-live="polite">
+    <div class="grab">
+      <button class="back" id="backBtn">← Volver a la ciudad</button>
+      <span class="pnum" id="pnum"></span>
+    </div>
+    <div class="pbody" id="pbody"></div>
+  </aside>
+
+  <div id="lb" role="dialog" aria-label="Imagen ampliada">
+    <button class="back x" id="lbX">✕ Cerrar</button>
+    <img id="lbImg" alt="">
+    <div class="cap" id="lbCap"></div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/city.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
