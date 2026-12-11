@@ -1,0 +1,1 @@
+{"cleanUrls": true, "rewrites": [{"source": "/css/:file", "destination": "/:file"}, {"source": "/js/:file", "destination": "/:file"}, {"source": "/assets/img/:file", "destination": "/:file"}]}
